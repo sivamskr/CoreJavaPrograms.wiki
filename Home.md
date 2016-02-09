@@ -1,4 +1,4 @@
-Welcome to the CoreJavaPrograms wiki!
+Welcome to the Core Programming !
 
 Java has been buzzword around for years and almost everyone are interested to start learning Java.
 
